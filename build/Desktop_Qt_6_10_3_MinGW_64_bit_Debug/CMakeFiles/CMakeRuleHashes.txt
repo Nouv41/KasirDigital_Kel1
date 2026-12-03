@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+1dbd31d7ede4f7b4097c53aa30f9f492 CMakeFiles/KasirDigital_Kel_1_autogen
+f5417120715b9ed4ec30c0712d4ad7f7 KasirDigital_Kel_1_autogen/timestamp
